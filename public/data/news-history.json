@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-10-26T17:57:46.074Z",
+  "updatedAt": "2026-11-12T17:24:28.138Z",
   "items": [
+    {
+      "title": "Samsung's next-gen OLED tech might arrive before LG's, bringing better brightness and efficiency",
+      "link": "https://www.techradar.com/phones/samsungs-next-gen-oled-tech-might-actually-arrive-before-lgs-the-brighter-and-more-efficient-pixels-seem-to-be-aimed-at-phones-and-smartwatches-rather-than-tvs-and-monitors",
+      "source": "TechRadar Phones",
+      "region": "Demand signal / UK",
+      "publishedAt": "Fri, 23 Oct 2026 22:00:00 +0000",
+      "summary": "Like LG Display, Samsung Display is developing OLED displays that use a fine metal mask-free manufacturing process. That may lead to brighter, more efficient and more affordable pa",
+      "firstFetchedAt": "2026-10-25T17:59:29.438Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "iPhone Duo Teardown: The Most Repairable Foldable Has a Huge Screen Problem",
+      "link": "https://www.ifixit.com/News/119895/iphone-duo-teardown",
+      "source": "iFixit News",
+      "region": "Technical / Global",
+      "publishedAt": "Sun, 25 Oct 2026 21:38:06 +0000",
+      "summary": "Apple’s folding iPhone finally made it to our teardown table. Some owners’ screens didn’t make it through setup. After fifteen years of patents and rumors, the iPhone Duo is here,&",
+      "firstFetchedAt": "2026-10-26T17:57:46.074Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "iFixit awards the iPhone Duo the highest repair score yet for a foldable",
+      "link": "https://www.techradar.com/phones/iphone/ifixit-tears-down-the-iphone-duo-and-awards-it-the-highest-repair-score-yet-for-a-foldable-but-replacing-the-inner-screen-and-hinge-takes-a-lot-of-work",
+      "source": "TechRadar Phones",
+      "region": "Demand signal / UK",
+      "publishedAt": "Sun, 25 Oct 2026 21:50:34 +0000",
+      "summary": "iFixit has uploaded a detailed teardown video of the iPhone Duo, if you want a really close look at Apple's new foldable.",
+      "firstFetchedAt": "2026-10-26T17:57:46.074Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "iPhone X Display & Back Replacement in 1 min 🤯 || #shorts #viral #viralvideos #trending #smartphone",
+      "link": "https://www.youtube.com/shorts/U3nzSDzaNrk",
+      "source": "DIYPhoneFix",
+      "region": "DIY video / Global",
+      "publishedAt": "2026-01-12 20:39:35",
+      "summary": "Latest peer video signal for DIY repair, parts demand, repair kits, tools, and customer interest.",
+      "firstFetchedAt": "2026-06-03T08:51:58.336Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "Samsung Galaxy A17 Screen Replacement – Genuine Samsung Display Repair Guide!",
+      "link": "https://www.youtube.com/watch?v=dJghNKnsy78",
+      "source": "iDoctor UK",
+      "region": "Peer video / UK",
+      "publishedAt": "2026-10-23 13:00:04",
+      "summary": "Latest peer video signal for DIY repair, parts demand, repair kits, tools, and customer interest.",
+      "firstFetchedAt": "2026-11-12T17:24:28.138Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "iPhone Duo Teardown: Double Screens, Double Repair Risk?",
+      "link": "https://www.youtube.com/watch?v=3MSg-ZOfqGA",
+      "source": "REWA Technology",
+      "region": "Peer video / Global",
+      "publishedAt": "2026-10-23 21:01:02",
+      "summary": "Latest peer video signal for DIY repair, parts demand, repair kits, tools, and customer interest.",
+      "firstFetchedAt": "2026-11-12T17:24:28.138Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "The Inner Display Camera On The Duo Is Bad For A Reason... @PhoneRepairGuru",
+      "link": "https://www.youtube.com/shorts/EOEltNdcSQQ",
+      "source": "Phone Repair Guru",
+      "region": "Peer video / Global",
+      "publishedAt": "2026-10-27 14:57:13",
+      "summary": "Latest peer video signal for DIY repair, parts demand, repair kits, tools, and customer interest.",
+      "firstFetchedAt": "2026-11-12T17:24:28.138Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "iPhone 14 Plus Screen Replacement – Step-by-Step Repair Guide!",
+      "link": "https://www.youtube.com/watch?v=X0U3QBuZT9Y",
+      "source": "iDoctor UK",
+      "region": "Peer video / UK",
+      "publishedAt": "2026-10-30 14:00:16",
+      "summary": "Latest peer video signal for DIY repair, parts demand, repair kits, tools, and customer interest.",
+      "firstFetchedAt": "2026-11-12T17:24:28.138Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "We Tore Down the MacBook PROLED XDR and Found the Secret of the Glowing Apple",
+      "link": "https://www.ifixit.com/News/120152/we-tore-down-the-macbook-proled-xdr-and-found-the-secret-of-the-glowing-apple",
+      "source": "iFixit News",
+      "region": "Technical / Global",
+      "publishedAt": "Tue, 10 Nov 2026 23:19:35 +0000",
+      "summary": "“Fancy new display” makes our screwdrivers nervous, and Apple’s latest MacBook has the fanciest display yet. The MacBook Pro with PROLED XDR is the first-ever touchscreen MacBook. ",
+      "firstFetchedAt": "2026-11-12T17:24:28.138Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "Samsung and Apple are both working on bigger wide foldables, new rumor claims",
+      "link": "https://www.gsmarena.com/samsung_and_apple_are_both_working_on_bigger_wide_foldables_new_rumor_claims-news-75446.php",
+      "source": "GSMArena",
+      "region": "Demand signal / Global",
+      "publishedAt": "Wed, 11 Nov 2026 22:33:02 +0100",
+      "summary": "Samsung and Apple both already have wide foldables on the market in the Galaxy Z Fold8 and the iPhone Duo. However, a new rumor today claims that both companies are actively workin",
+      "firstFetchedAt": "2026-11-12T17:24:28.138Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "Motorola Signature 27 announced with 7,000mAh battery and 12,000-nit display",
+      "link": "https://www.techradar.com/phones/motorola-phones/motorola-signature-27-announced-with-a-7-000mah-battery-and-the-brightest-display-available-in-a-smartphone-but-itll-cost-you-more-than-an-iphone-18-pro",
+      "source": "TechRadar Phones",
+      "region": "Demand signal / UK",
+      "publishedAt": "Thu, 05 Nov 2026 13:00:00 +0000",
+      "summary": "The Motorola Signature 27 is a true flagship with multiple smartphone firsts, but it's priced accordingly.",
+      "firstFetchedAt": "2026-11-12T17:24:28.138Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
+    {
+      "title": "Samsung takes a jab at iPhone Duo's sidebar",
+      "link": "https://www.gsmarena.com/samsung_takes_a_jab_at_iphone_duos_sidebar-news-75444.php",
+      "source": "GSMArena",
+      "region": "Demand signal / Global",
+      "publishedAt": "Wed, 11 Nov 2026 21:01:02 +0100",
+      "summary": "Samsung’s latest ad takes a literal punch at Apple’s iPhone Duo and more specifically, its sidebar. That’s the new adaptive navigation system implemented on the Duo, where UI eleme",
+      "firstFetchedAt": "2026-11-12T17:24:28.138Z",
+      "lastFetchedAt": "2026-11-12T17:24:28.138Z"
+    },
     {
       "title": "Can’t Your Phone Handle the Heat? Here’s How to Protect Your iPhone",
       "link": "https://iphonerepairbase.co.uk/cant-your-phone-handle-the-heat-heres-how-to-protect-your-iphone/",
@@ -52,26 +172,6 @@
       "lastFetchedAt": "2026-10-26T17:57:46.074Z"
     },
     {
-      "title": "Samsung's next-gen OLED tech might arrive before LG's, bringing better brightness and efficiency",
-      "link": "https://www.techradar.com/phones/samsungs-next-gen-oled-tech-might-actually-arrive-before-lgs-the-brighter-and-more-efficient-pixels-seem-to-be-aimed-at-phones-and-smartwatches-rather-than-tvs-and-monitors",
-      "source": "TechRadar Phones",
-      "region": "Demand signal / UK",
-      "publishedAt": "Fri, 23 Oct 2026 22:00:00 +0000",
-      "summary": "Like LG Display, Samsung Display is developing OLED displays that use a fine metal mask-free manufacturing process. That may lead to brighter, more efficient and more affordable pa",
-      "firstFetchedAt": "2026-10-25T17:59:29.438Z",
-      "lastFetchedAt": "2026-10-26T17:57:46.074Z"
-    },
-    {
-      "title": "iPhone Duo Teardown: The Most Repairable Foldable Has a Huge Screen Problem",
-      "link": "https://www.ifixit.com/News/119895/iphone-duo-teardown",
-      "source": "iFixit News",
-      "region": "Technical / Global",
-      "publishedAt": "Sun, 25 Oct 2026 21:38:06 +0000",
-      "summary": "Apple’s folding iPhone finally made it to our teardown table. Some owners’ screens didn’t make it through setup. After fifteen years of patents and rumors, the iPhone Duo is here,&",
-      "firstFetchedAt": "2026-10-26T17:57:46.074Z",
-      "lastFetchedAt": "2026-10-26T17:57:46.074Z"
-    },
-    {
       "title": "Poco X8s debuts with a 6.35-inch OLED display, Snapdragon 7 Gen 4 chipset",
       "link": "https://www.gsmarena.com/poco_x8s_debuts_with_a_635inch_oled_display_snapdragon_7_gen_4_chipset-news-75204.php",
       "source": "GSMArena",
@@ -98,16 +198,6 @@
       "region": "Demand signal / Global",
       "publishedAt": "Mon, 26 Oct 2026 18:11:02 +0100",
       "summary": "Memory prices have been skyrocketing for a while now, and that has been eating into smartphone makers' margins. Samsung's mobile division in particular is reportedly facing its fir",
-      "firstFetchedAt": "2026-10-26T17:57:46.074Z",
-      "lastFetchedAt": "2026-10-26T17:57:46.074Z"
-    },
-    {
-      "title": "iFixit awards the iPhone Duo the highest repair score yet for a foldable",
-      "link": "https://www.techradar.com/phones/iphone/ifixit-tears-down-the-iphone-duo-and-awards-it-the-highest-repair-score-yet-for-a-foldable-but-replacing-the-inner-screen-and-hinge-takes-a-lot-of-work",
-      "source": "TechRadar Phones",
-      "region": "Demand signal / UK",
-      "publishedAt": "Sun, 25 Oct 2026 21:50:34 +0000",
-      "summary": "iFixit has uploaded a detailed teardown video of the iPhone Duo, if you want a really close look at Apple's new foldable.",
       "firstFetchedAt": "2026-10-26T17:57:46.074Z",
       "lastFetchedAt": "2026-10-26T17:57:46.074Z"
     },
@@ -180,16 +270,6 @@
       "summary": "It’s high time for Apple to increase the charging power. There are many reasons to love Apple smartphones, but their charging speed is not one of them. However, there is finally so",
       "firstFetchedAt": "2026-10-25T17:59:29.438Z",
       "lastFetchedAt": "2026-10-25T17:59:29.438Z"
-    },
-    {
-      "title": "iPhone X Display & Back Replacement in 1 min 🤯 || #shorts #viral #viralvideos #trending #smartphone",
-      "link": "https://www.youtube.com/shorts/U3nzSDzaNrk",
-      "source": "DIYPhoneFix",
-      "region": "DIY video / Global",
-      "publishedAt": "2026-01-12 20:39:35",
-      "summary": "Latest peer video signal for DIY repair, parts demand, repair kits, tools, and customer interest.",
-      "firstFetchedAt": "2026-06-03T08:51:58.336Z",
-      "lastFetchedAt": "2026-10-18T16:14:35.783Z"
     },
     {
       "title": "iPhone 15 Pro Battery Replacement – Genuine Apple Battery Repair Guide!",
